@@ -68,7 +68,7 @@
   "dependencies": {
     "@actions/core": "^1.11.1",
     "@googleapis/drive": "^18.0.0",
-    "glob": "^11.0.3"
+    "glob": "^13.0.6"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
